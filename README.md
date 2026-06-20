@@ -33,11 +33,23 @@ v | 0xF
 - cmake
 - ninja
 - ROMs
+- SDL3
 
 ## Running
 
+- **chk the cmakelists.txt for/change the files needed**
+
 ```bash
     cmake -S . -B build -G Ninja
-    cmake --build build
+    cmake --build build 
+```
+
+- copy the sdl3.dll into the build folder
+
+```bash
     build\chip8.exe <scale> <delay> <ROM>
 ```
+
+## Note
+
+there'll be some weird modifications coz the original one was made with SDL2, glad and imgui, this one only uses SDL3, so yes be careful
